@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f829f7af3f52d720cf45c51a6b27b913",
+    "content-hash": "3b678bb9220d5954510ba0868bd311e9",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -3877,16 +3877,16 @@
         },
         {
             "name": "livewire/livewire",
-            "version": "v4.2.1",
+            "version": "v4.4.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/livewire/livewire.git",
-                "reference": "93e972fa42c1b34fff1550093ab94f778d81ea5a"
+                "reference": "bc405ddd36eea5f08a60113ea79d3030ba3b9911"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/livewire/livewire/zipball/93e972fa42c1b34fff1550093ab94f778d81ea5a",
-                "reference": "93e972fa42c1b34fff1550093ab94f778d81ea5a",
+                "url": "https://api.github.com/repos/livewire/livewire/zipball/bc405ddd36eea5f08a60113ea79d3030ba3b9911",
+                "reference": "bc405ddd36eea5f08a60113ea79d3030ba3b9911",
                 "shasum": ""
             },
             "require": {
@@ -3941,7 +3941,7 @@
             "description": "A front-end framework for Laravel.",
             "support": {
                 "issues": "https://github.com/livewire/livewire/issues",
-                "source": "https://github.com/livewire/livewire/tree/v4.2.1"
+                "source": "https://github.com/livewire/livewire/tree/v4.4.14"
             },
             "funding": [
                 {
@@ -3949,7 +3949,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-02-28T00:01:19+00:00"
+            "time": "2026-12-29T02:38:59+00:00"
         },
         {
             "name": "maennchen/zipstream-php",
@@ -9774,62 +9774,6 @@
                 }
             ],
             "time": "2026-02-06T10:53:26+00:00"
-        },
-        {
-            "name": "carthage-software/mago",
-            "version": "1.14.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/carthage-software/mago.git",
-                "reference": "197dae097f525914ed7451b3d2fd7432adf104a7"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/carthage-software/mago/zipball/197dae097f525914ed7451b3d2fd7432adf104a7",
-                "reference": "197dae097f525914ed7451b3d2fd7432adf104a7",
-                "shasum": ""
-            },
-            "require": {
-                "php": "~8.1 || ~8.2 || ~8.3 || ~8.4 || ~8.5 || ~8.6"
-            },
-            "suggest": {
-                "ext-curl": "To show binary download progress"
-            },
-            "bin": [
-                "composer/bin/mago"
-            ],
-            "type": "library",
-            "autoload": {
-                "files": [
-                    "composer/functions.php",
-                    "composer/internal.php"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT OR Apache-2.0"
-            ],
-            "authors": [
-                {
-                    "name": "Saif Eddin Gmati",
-                    "email": "azjezz@carthage.software"
-                }
-            ],
-            "description": "Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.",
-            "keywords": [
-                "dev"
-            ],
-            "support": {
-                "issues": "https://github.com/carthage-software/mago/issues",
-                "source": "https://github.com/carthage-software/mago/tree/1.14.0"
-            },
-            "funding": [
-                {
-                    "url": "https://github.com/azjezz",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-03-09T20:07:15+00:00"
         },
         {
             "name": "composer/class-map-generator",
